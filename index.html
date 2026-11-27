@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#09090d">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="CART3R Voice">
+<title>CART3R Voice Studio</title>
+<style>
+:root{--bg:#08080c;--panel:#121218;--panel2:#191920;--line:#38202a;--red:#f12e54;--red2:#a91537;--muted:#aaa5ad;--white:#f7f4f6;--green:#67dda0}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 10% 0%,#30101c 0,transparent 38%),var(--bg);color:var(--white);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;min-height:100vh;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+button,textarea,select,input{font:inherit}button{cursor:pointer}
+.app{max-width:760px;margin:auto;padding:18px 15px 36px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:8px 0 20px}
+.brand{display:flex;align-items:center;gap:11px}.logo{width:44px;height:44px;border-radius:14px;background:linear-gradient(145deg,#60152c,#1a0c12);border:1px solid #a82a49;display:grid;place-items:center;color:#ff5576;font-size:23px;box-shadow:0 0 22px #d31d4933}
+.brand h1{font-size:16px;letter-spacing:1.2px;margin:0;font-weight:850}.brand small{display:block;color:#ff6b87;font-size:9px;letter-spacing:2px;margin-top:4px}
+.pill{border:1px solid #28553e;background:#10251b;color:#8ae7b2;padding:6px 9px;border-radius:30px;font-size:10px;font-weight:800}
+.hero{border:1px solid #76223a;background:linear-gradient(120deg,#35101fdd,#111117f2);border-radius:21px;padding:21px 19px;margin-bottom:15px;box-shadow:0 12px 35px #0008}
+.kicker{color:#ff718b;font-size:10px;font-weight:800;letter-spacing:2px}.hero h2{font-size:27px;line-height:1.08;margin:9px 0}.hero p{color:#c7b9bf;font-size:13px;line-height:1.5;margin:0}
+.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin:14px 0}
+.tab{background:#14141b;color:#bdb8c0;border:1px solid #302630;border-radius:12px;padding:11px 5px;font-size:12px;font-weight:750}
+.tab.active{background:#411323;border-color:#d52b50;color:white;box-shadow:0 0 15px #e62b4c22}
+.card{background:linear-gradient(160deg,#15151c,#101015);border:1px solid var(--line);border-radius:18px;padding:16px;margin:12px 0}
+.card h3{font-size:14px;margin:0 0 12px;letter-spacing:.3px}
+label{display:block;font-size:11px;color:#c6bdc3;font-weight:700;margin:12px 0 7px}
+textarea,select,input[type=text]{width:100%;background:#09090e;color:#f7f4f6;border:1px solid #44303a;border-radius:12px;padding:12px;outline:none}
+textarea{min-height:170px;resize:vertical;line-height:1.5;font-size:15px}
+textarea:focus,select:focus,input:focus{border-color:#e43c60;box-shadow:0 0 0 2px #e43c6022}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}.rangehead{display:flex;justify-content:space-between;color:#c9c0c6;font-size:11px;margin:13px 0 5px}
+input[type=range]{width:100%;accent-color:#f12e54}
+.actions{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:8px;margin-top:13px}
+.btn{border:1px solid #713044;border-radius:12px;background:#21131a;color:#f7edf0;padding:12px 8px;font-size:12px;font-weight:800}
+.btn.primary{background:linear-gradient(100deg,#941a3b,#ed3158);border-color:#ff5477;color:white}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.status{color:#aaa5ad;font-size:11px;line-height:1.5;margin-top:10px;min-height:17px}
+.meter{height:5px;border-radius:9px;background:#29232a;overflow:hidden;margin-top:8px}.meter>i{display:block;height:100%;width:0;background:linear-gradient(90deg,#a91537,#ff6682);transition:width .2s}
+.note{border-left:3px solid #d93458;background:#24121a;padding:11px 12px;border-radius:0 10px 10px 0;color:#cdbdc4;font-size:11px;line-height:1.5;margin:12px 0}
+.historyitem{padding:12px;border:1px solid #33252c;border-radius:12px;margin:8px 0;background:#0d0d12}
+.historyitem strong{font-size:12px}.historyitem small{display:block;color:#aaa;font-size:10px;margin-top:4px}
+.historyitem button{margin-top:8px}
+.hidden{display:none!important}.footer{text-align:center;color:#77717a;font-size:10px;padding:20px 4px}
+.badge{font-size:9px;color:#ff9aac;border:1px solid #6d293c;border-radius:30px;padding:4px 7px}
+@media(max-width:390px){.hero h2{font-size:24px}.actions{grid-template-columns:1fr 1fr}.actions .primary{grid-column:span 2}.row{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="app">
+<header>
+ <div class="brand"><div class="logo">◖</div><div><h1>CART3R VOICE STUDIO</h1><small>MOBILE AUDIO WORKSPACE</small></div></div>
+ <span class="pill">● READY</span>
+</header>
+<section class="hero">
+ <div class="kicker">BUILD 2.0 · IPHONE EDITION</div>
+ <h2>Give your words<br> a voice.</h2>
+ <p>Turn text into speech using voices available on your iPhone. Simple, private-by-default, and free to use.</p>
+</section>
+<nav class="tabs" aria-label="Main navigation">
+ <button class="tab active" data-tab="studio">🎙 Studio</button>
+ <button class="tab" data-tab="voices">♬ Voices</button>
+ <button class="tab" data-tab="history">◷ History</button>
+</nav>
+<main id="studio" class="page">
+ <section class="card">
+  <h3>01 / TEXT TO SPEECH <span class="badge">DEVICE ENGINE</span></h3>
+  <label for="script">YOUR SCRIPT</label>
+  <textarea id="script" maxlength="5000" placeholder="Type or paste your script here...">Welcome to CART3R Voice Studio. Your words, brought to life.</textarea>
+  <div class="rangehead"><span>Script length</span><span id="count">68 / 5000</span></div><div class="meter"><i id="meter"></i></div>
+  <div class="row">
+   <div><label for="language">VOICE LANGUAGE</label><select id="language"><option value="all">All languages</option></select></div>
+   <div><label for="voice">AVAILABLE VOICE</label><select id="voice"><option>Loading voices...</option></select></div>
+  </div>
+  <div class="rangehead"><span>Speaking speed</span><b id="rateVal">1.0×</b></div>
+  <input id="rate" type="range" min=".6" max="1.5" step=".1" value="1">
+  <div class="rangehead"><span>Pitch</span><b id="pitchVal">1.0</b></div>
+  <input id="pitch" type="range" min=".7" max="1.4" step=".1" value="1">
+  <div class="actions">
+   <button class="btn primary" id="speak">▶ GENERATE & PLAY</button>
+   <button class="btn" id="pause">Ⅱ PAUSE</button>
+   <button class="btn" id="stop">■ STOP</button>
+  </div>
+  <div class="status" id="status" role="status">Ready. Tap Generate & Play to start speaking.</div>
+ </section>
+ <section class="card">
+  <h3>02 / QUICK TOOLS</h3>
+  <div class="actions">
+   <button class="btn" id="copy">COPY TEXT</button>
+   <button class="btn" id="downloadText">SAVE SCRIPT</button>
+   <button class="btn" id="clear">CLEAR</button>
+  </div>
+  <div class="note">This first iPhone edition plays speech through your device's speech engine. Safari does not provide a reliable way to capture that speech as an MP3/WAV file, so the Save Script button saves your text, not generated audio.</div>
+ </section>
+</main>
+<main id="voices" class="page hidden">
+ <section class="card">
+  <h3>VOICE LIBRARY</h3>
+  <p class="status">These are voices exposed by iOS/Safari on this device. The available list depends on your iPhone language and downloaded system voices.</p>
+  <label for="voiceSearch">SEARCH VOICES</label><input type="text" id="voiceSearch" placeholder="Search name or language...">
+  <div id="voiceList"></div>
+  <div class="note">To add or download more iPhone voices, check Settings → Accessibility → Spoken Content → Voices. Menu names may vary by iOS version.</div>
+ </section>
+</main>
+<main id="history" class="page hidden">
+ <section class="card">
+  <h3>RECENT SCRIPTS</h3>
+  <p class="status">Your recent scripts are stored in this browser on this device.</p>
+  <div id="historyList"></div>
+  <button class="btn" id="clearHistory">CLEAR HISTORY</button>
+ </section>
+</main>
+<div class="footer">CART3R VOICE STUDIO · V2.0 · No subscriptions · No payment features</div>
+</div>
+<script>
+(()=>{
+ const $=id=>document.getElementById(id);
+ const synth=window.speechSynthesis;
+ let voices=[];
+ let history=readHistory();
+ function readHistory(){try{return JSON.parse(localStorage.getItem('cart3r_history')||'[]')}catch(e){return []}}
+ function saveHistory(){try{localStorage.setItem('cart3r_history',JSON.stringify(history.slice(0,30)))}catch(e){}}
+ function setStatus(msg){$('status').textContent=msg}
+ function refreshVoices(){
+  if(!synth){$('voice').innerHTML='<option>Speech synthesis unavailable</option>';setStatus('Speech synthesis is not available in this browser. Open this page in Safari.');return}
+  voices=synth.getVoices()||[];
+  const previous=$('voice').value;
+  const lang=$('language').value;
+  const filtered=voices.filter(v=>lang==='all'||v.lang.toLowerCase().startsWith(lang.toLowerCase()));
+  $('voice').innerHTML='';
+  if(!filtered.length){$('voice').add(new Option('Default device voice',''));return}
+  filtered.forEach(v=>{const label=`${v.name} (${v.lang})${v.default?' · Default':''}`;$('voice').add(new Option(label,v.voiceURI))});
+  if(previous&&[...$('voice').options].some(o=>o.value===previous))$('voice').value=previous;
+  renderVoiceList();
+ }
+ function renderVoiceList(){
+  const q=($('voiceSearch')?.value||'').toLowerCase();
+  const lang=$('language').value;
+  const list=voices.filter(v=>(lang==='all'||v.lang.toLowerCase().startsWith(lang))&&(`${v.name} ${v.lang}`.toLowerCase().includes(q)));
+  $('voiceList').innerHTML=list.length?list.map(v=>`<div class="historyitem"><strong>${escapeHtml(v.name)}</strong><small>${escapeHtml(v.lang)}${v.default?' · Default':''}</small><button class="btn" data-use="${escapeHtml(v.voiceURI)}">USE VOICE</button></div>`).join(''):'<p class="status">No matching voices found on this device.</p>';
+  $('voiceList').querySelectorAll('[data-use]').forEach(b=>b.addEventListener('click',()=>{$('voice').value=b.dataset.use;switchTab('studio');setStatus('Voice selected: '+(voices.find(v=>v.voiceURI===b.dataset.use)?.name||'Selected voice'))}));
+ }
+ function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+ function refreshLanguages(){
+  const langs=[...new Set(voices.map(v=>v.lang).filter(Boolean))].sort();
+  $('language').innerHTML='<option value="all">All languages</option>';
+  langs.forEach(l=>$('language').add(new Option(l,l)));
+ }
+ function updateCount(){
+  const n=$('script').value.length;$('count').textContent=`${n} / 5000`;$('meter').style.width=(n/5000*100)+'%';
+ }
+ function switchTab(name){
+  document.querySelectorAll('.page').forEach(p=>p.classList.toggle('hidden',p.id!==name));
+  document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('active',b.dataset.tab===name));
+  if(name==='history')renderHistory();
+  if(name==='voices')renderVoiceList();
+ }
+ function renderHistory(){
+  $('historyList').innerHTML=history.length?history.map((h,i)=>`<div class="historyitem"><strong>${escapeHtml(h.text.slice(0,65))}${h.text.length>65?'…':''}</strong><small>${escapeHtml(h.date)} · ${escapeHtml(h.voice)}</small><button class="btn" data-load="${i}">LOAD SCRIPT</button></div>`).join(''):'<p class="status">No saved scripts yet. Generate speech to add one.</p>';
+  $('historyList').querySelectorAll('[data-load]').forEach(b=>b.addEventListener('click',()=>{$('script').value=history[+b.dataset.load].text;updateCount();switchTab('studio');setStatus('Script loaded into the editor.')}));
+ }
+ $('script').addEventListener('input',updateCount);
+ $('rate').addEventListener('input',()=> $('rateVal').textContent=Number($('rate').value).toFixed(1)+'×');
+ $('pitch').addEventListener('input',()=> $('pitchVal').textContent=Number($('pitch').value).toFixed(1));
+ $('language').addEventListener('change',refreshVoices);
+ $('voiceSearch').addEventListener('input',renderVoiceList);
+ document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>switchTab(b.dataset.tab)));
+ $('speak').addEventListener('click',()=>{
+  const text=$('script').value.trim();
+  if(!text){setStatus('Write or paste some text first.');return}
+  if(!synth){setStatus('Speech synthesis is unavailable. Please use Safari.');return}
+  synth.cancel();
+  const utterance=new SpeechSynthesisUtterance(text);
+  const selected=voices.find(v=>v.voiceURI===$('voice').value);
+  if(selected)utterance.voice=selected;
+  utterance.rate=Number($('rate').value);
+  utterance.pitch=Number($('pitch').value);
+  utterance.onstart=()=>setStatus('Speaking now… Keep this page open while audio plays.');
+  utterance.onend=()=>setStatus('Playback finished.');
+  utterance.onerror=e=>setStatus('Speech error: '+(e.error||'Unable to speak this text.'));
+  synth.speak(utterance);
+  history.unshift({text,date:new Date().toLocaleString(),voice:selected?selected.name:'Default device voice'});
+  history=history.slice(0,30);saveHistory();
+ });
+ $('pause').addEventListener('click',()=>{if(!synth)return;if(synth.paused){synth.resume();setStatus('Playback resumed.')}else if(synth.speaking){synth.pause();setStatus('Playback paused.')}else setStatus('Nothing is playing right now.')});
+ $('stop').addEventListener('click',()=>{if(synth)synth.cancel();setStatus('Playback stopped.')});
+ $('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('script').value);setStatus('Script copied to clipboard.')}catch(e){$('script').select();setStatus('Select and copy the text manually.') }});
+ $('downloadText').addEventListener('click',()=>{const blob=new Blob([$('script').value],{type:'text/plain;charset=utf-8'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='cart3r-voice-script.txt';a.click();URL.revokeObjectURL(url);setStatus('Text script saved.')});
+ $('clear').addEventListener('click',()=>{$('script').value='';updateCount();setStatus('Editor cleared.')});
+ $('clearHistory').addEventListener('click',()=>{if(confirm('Clear saved script history?')){history=[];saveHistory();renderHistory()}});
+ if(synth){refreshVoices();if('onvoiceschanged'in synth)synth.onvoiceschanged=()=>{refreshLanguages();refreshVoices()};setTimeout(()=>{refreshLanguages();refreshVoices()},700)}
+ updateCount();
+})();
+</script>
+</body>
+</html>
