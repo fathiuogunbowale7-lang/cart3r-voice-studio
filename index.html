@@ -2,193 +2,177 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#09090d">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101014">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="CART3R Voice">
-<title>CART3R Voice Studio</title>
+<title>CART3R CUT V2</title>
 <style>
-:root{--bg:#08080c;--panel:#121218;--panel2:#191920;--line:#38202a;--red:#f12e54;--red2:#a91537;--muted:#aaa5ad;--white:#f7f4f6;--green:#67dda0}
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 10% 0%,#30101c 0,transparent 38%),var(--bg);color:var(--white);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;min-height:100vh;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
-button,textarea,select,input{font:inherit}button{cursor:pointer}
-.app{max-width:760px;margin:auto;padding:18px 15px 36px}
-header{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:8px 0 20px}
-.brand{display:flex;align-items:center;gap:11px}.logo{width:44px;height:44px;border-radius:14px;background:linear-gradient(145deg,#60152c,#1a0c12);border:1px solid #a82a49;display:grid;place-items:center;color:#ff5576;font-size:23px;box-shadow:0 0 22px #d31d4933}
-.brand h1{font-size:16px;letter-spacing:1.2px;margin:0;font-weight:850}.brand small{display:block;color:#ff6b87;font-size:9px;letter-spacing:2px;margin-top:4px}
-.pill{border:1px solid #28553e;background:#10251b;color:#8ae7b2;padding:6px 9px;border-radius:30px;font-size:10px;font-weight:800}
-.hero{border:1px solid #76223a;background:linear-gradient(120deg,#35101fdd,#111117f2);border-radius:21px;padding:21px 19px;margin-bottom:15px;box-shadow:0 12px 35px #0008}
-.kicker{color:#ff718b;font-size:10px;font-weight:800;letter-spacing:2px}.hero h2{font-size:27px;line-height:1.08;margin:9px 0}.hero p{color:#c7b9bf;font-size:13px;line-height:1.5;margin:0}
-.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin:14px 0}
-.tab{background:#14141b;color:#bdb8c0;border:1px solid #302630;border-radius:12px;padding:11px 5px;font-size:12px;font-weight:750}
-.tab.active{background:#411323;border-color:#d52b50;color:white;box-shadow:0 0 15px #e62b4c22}
-.card{background:linear-gradient(160deg,#15151c,#101015);border:1px solid var(--line);border-radius:18px;padding:16px;margin:12px 0}
-.card h3{font-size:14px;margin:0 0 12px;letter-spacing:.3px}
-label{display:block;font-size:11px;color:#c6bdc3;font-weight:700;margin:12px 0 7px}
-textarea,select,input[type=text]{width:100%;background:#09090e;color:#f7f4f6;border:1px solid #44303a;border-radius:12px;padding:12px;outline:none}
-textarea{min-height:170px;resize:vertical;line-height:1.5;font-size:15px}
-textarea:focus,select:focus,input:focus{border-color:#e43c60;box-shadow:0 0 0 2px #e43c6022}
-.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}.rangehead{display:flex;justify-content:space-between;color:#c9c0c6;font-size:11px;margin:13px 0 5px}
-input[type=range]{width:100%;accent-color:#f12e54}
-.actions{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:8px;margin-top:13px}
-.btn{border:1px solid #713044;border-radius:12px;background:#21131a;color:#f7edf0;padding:12px 8px;font-size:12px;font-weight:800}
-.btn.primary{background:linear-gradient(100deg,#941a3b,#ed3158);border-color:#ff5477;color:white}
-.btn:disabled{opacity:.45;cursor:not-allowed}
-.status{color:#aaa5ad;font-size:11px;line-height:1.5;margin-top:10px;min-height:17px}
-.meter{height:5px;border-radius:9px;background:#29232a;overflow:hidden;margin-top:8px}.meter>i{display:block;height:100%;width:0;background:linear-gradient(90deg,#a91537,#ff6682);transition:width .2s}
-.note{border-left:3px solid #d93458;background:#24121a;padding:11px 12px;border-radius:0 10px 10px 0;color:#cdbdc4;font-size:11px;line-height:1.5;margin:12px 0}
-.historyitem{padding:12px;border:1px solid #33252c;border-radius:12px;margin:8px 0;background:#0d0d12}
-.historyitem strong{font-size:12px}.historyitem small{display:block;color:#aaa;font-size:10px;margin-top:4px}
-.historyitem button{margin-top:8px}
-.hidden{display:none!important}.footer{text-align:center;color:#77717a;font-size:10px;padding:20px 4px}
-.badge{font-size:9px;color:#ff9aac;border:1px solid #6d293c;border-radius:30px;padding:4px 7px}
-@media(max-width:390px){.hero h2{font-size:24px}.actions{grid-template-columns:1fr 1fr}.actions .primary{grid-column:span 2}.row{grid-template-columns:1fr}}
+:root{--bg:#0d0e12;--panel:#171920;--panel2:#222530;--line:#303440;--muted:#9da3b2;--text:#f7f8fb;--pink:#ff4268;--pink2:#b8214a;--cyan:#66d9ed}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}body{padding:env(safe-area-inset-top) 0 calc(76px + env(safe-area-inset-bottom))}button,input,select,textarea{font:inherit}button{border:1px solid var(--line);background:#242833;color:#f7f8fb;border-radius:10px;padding:10px 12px;font-weight:650}button:active{transform:scale(.98)}button.primary{background:linear-gradient(135deg,#ff5575,#d82c56);border:0;color:#fff}button:disabled{opacity:.4}header{height:58px;position:sticky;top:0;z-index:20;background:#101116f2;backdrop-filter:blur(14px);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 13px}.brand{display:flex;align-items:center;gap:9px}.logo{height:34px;width:34px;border-radius:10px;background:linear-gradient(140deg,#ff6c8b,#8b1438);display:grid;place-items:center;font-weight:950}.brand strong{font-size:16px;letter-spacing:.5px}.brand small{display:block;color:var(--muted);font-size:9px;letter-spacing:1.8px;margin-top:2px}.headActions{display:flex;gap:7px}.headActions button{padding:8px 10px}.wrap{max-width:1050px;margin:auto;padding:11px}.topNotice{border:1px solid #563043;background:#24141d;color:#ffdce5;padding:10px 12px;border-radius:12px;font-size:11px;line-height:1.4;margin-bottom:10px}.workspace{display:grid;gap:10px}.previewPanel,.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:11px}.previewTop{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}.previewTop b{font-size:12px;letter-spacing:.7px}.muted{color:var(--muted);font-size:11px;line-height:1.45}.stage{position:relative;background:#050507;width:min(100%,340px);aspect-ratio:9/16;margin:auto;border-radius:9px;overflow:hidden;display:grid;place-items:center}.stage video{width:100%;height:100%;object-fit:contain;background:#050507}.stage canvas{width:100%;height:100%;object-fit:contain}.stage .placeholder{padding:25px;text-align:center;color:#9298a6;font-size:12px}.stage .placeholder b{display:block;color:white;font-size:17px;margin:8px}.playrow{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:9px}.round{width:39px;height:39px;border-radius:50%;padding:0;font-size:16px}.timecode{font-variant-numeric:tabular-nums;color:#d8dbe3;font-size:11px}.mainTabs{display:flex;gap:5px;overflow:auto;padding:2px 0 9px;scrollbar-width:none}.mainTabs button{white-space:nowrap;font-size:11px;padding:9px 11px}.mainTabs button.active{background:#421b2a;border-color:#a83251;color:#ff9db1}.panelTitle{display:flex;align-items:center;justify-content:space-between;font-size:12px;font-weight:800;letter-spacing:.5px;margin-bottom:9px}.panelTitle span{color:var(--muted);font-weight:500;letter-spacing:0}.toolPanel{display:none}.toolPanel.active{display:block}.toolGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}.toolTile{min-height:64px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;font-size:10px;padding:7px 4px}.toolTile i{font-style:normal;font-size:19px}.field{margin:10px 0}.field label{display:flex;justify-content:space-between;gap:8px;color:#cbd0da;font-size:11px;margin-bottom:6px}.field input[type=text],.field input[type=number],.field textarea,.field select{width:100%;background:#0e1016;border:1px solid var(--line);border-radius:9px;color:white;padding:10px}.field textarea{min-height:55px;resize:vertical}.field input[type=range]{width:100%;accent-color:var(--pink)}.field input[type=color]{width:100%;height:36px;background:#0e1016;border:1px solid var(--line);border-radius:8px}.two{display:grid;grid-template-columns:1fr 1fr;gap:8px}.mediaList{display:flex;gap:7px;overflow:auto;padding:4px 0}.mediaChip{min-width:112px;max-width:150px;background:#252a35;border:1px solid var(--line);border-radius:9px;padding:8px;font-size:10px;overflow:hidden}.mediaChip strong{display:block;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}.mediaChip small{color:var(--muted)}.timelineShell{background:#0d0f14;border:1px solid #2a2e39;border-radius:11px;padding:9px;overflow:hidden}.ruler{height:18px;display:flex;justify-content:space-between;color:#89909e;font-size:9px;border-bottom:1px solid #343946;margin-bottom:7px}.trackRow{display:grid;grid-template-columns:49px 1fr;gap:6px;align-items:stretch;margin:6px 0}.trackName{font-size:9px;color:#aab0bd;display:flex;align-items:center}.trackLane{min-height:39px;border-radius:6px;background:#171c26;display:flex;gap:3px;padding:3px;overflow:auto}.trackBlock{min-width:52px;max-width:170px;flex:1;background:#31556c;border:1px solid #4c819e;border-radius:5px;padding:5px;color:#effaff;font-size:9px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}.trackBlock.textBlock{background:#633149;border-color:#a34d70}.trackBlock.audioBlock{background:#23594f;border-color:#398e7d}.trackBlock.selected{outline:2px solid #ff7290}.timelineControls{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}.timelineControls button{font-size:10px;padding:8px}.clipList{display:flex;flex-direction:column;gap:6px;margin-top:8px}.clipItem{background:#20242e;border:1px solid var(--line);border-radius:9px;padding:8px;display:grid;grid-template-columns:1fr auto;gap:6px;align-items:center}.clipItem.sel{border-color:var(--pink)}.clipItem strong{display:block;font-size:10px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.clipItem small{color:var(--muted);font-size:9px}.clipItem .miniBtns{display:flex;gap:4px}.miniBtns button{font-size:10px;padding:6px 8px}.bottomBar{position:fixed;bottom:0;left:0;right:0;z-index:30;background:#11131af2;backdrop-filter:blur(14px);border-top:1px solid var(--line);padding:9px 12px calc(9px + env(safe-area-inset-bottom));display:flex;gap:8px}.bottomBar button{flex:1}.status{font-size:10px;color:var(--muted);min-height:15px;margin-top:7px}.progress{height:5px;background:#333744;border-radius:8px;overflow:hidden;margin-top:7px}.progress div{height:100%;width:0;background:var(--pink)}.hidden{display:none!important}.modal{position:fixed;inset:0;background:#000b;z-index:50;display:none;align-items:flex-end;justify-content:center}.modal.show{display:flex}.modalBox{background:#1a1d26;border:1px solid #3b414e;border-radius:18px 18px 0 0;padding:17px;width:100%;max-width:600px;max-height:80vh;overflow:auto}.modalBox h3{margin:0 0 10px}.modalActions{display:flex;gap:8px;margin-top:12px}.modalActions button{flex:1}.smallNote{font-size:10px;color:#969eac;line-height:1.45;margin-top:8px}
+@media(min-width:780px){body{padding-bottom:25px}.workspace{grid-template-columns:minmax(280px,390px) minmax(350px,1fr);align-items:start}.previewPanel{position:sticky;top:70px}.stage{width:min(100%,360px)}.bottomBar{position:static;max-width:1050px;margin:0 auto 20px;border:0;background:transparent;padding:0 12px}.wrap{padding:14px}}
 </style>
 </head>
 <body>
-<div class="app">
-<header>
- <div class="brand"><div class="logo">◖</div><div><h1>CART3R VOICE STUDIO</h1><small>MOBILE AUDIO WORKSPACE</small></div></div>
- <span class="pill">● READY</span>
-</header>
-<section class="hero">
- <div class="kicker">BUILD 2.0 · IPHONE EDITION</div>
- <h2>Give your words<br> a voice.</h2>
- <p>Turn text into speech using voices available on your iPhone. Simple, private-by-default, and free to use.</p>
+<header><div class="brand"><div class="logo">C</div><div><strong>CART3R CUT</strong><small>CREATIVE VIDEO STUDIO · V2</small></div></div><div class="headActions"><button id="newProject">＋</button><button id="importBtn" class="primary">Import</button><button id="exportTop">Export</button></div></header>
+<main class="wrap">
+<div class="topNotice"><b>Independent editor · no account · no subscription.</b> Media is processed in your browser. iPhone Safari has memory and codec limits; long 1080p projects may fail. Start with short clips. This is a V2 foundation, not a clone of CapCut's proprietary engine.</div>
+<div class="workspace">
+<section class="previewPanel">
+<div class="previewTop"><b>PLAYER</b><span class="muted" id="projectMeta">Untitled project · 9:16</span></div>
+<div class="stage" id="stage"><video id="player" playsinline webkit-playsinline preload="metadata"></video><canvas id="previewCanvas" class="hidden"></canvas><div class="placeholder" id="placeholder"><div style="font-size:30px">▣</div><b>Your preview appears here</b>Import videos to start your edit.</div></div>
+<div class="playrow"><button class="round" id="toStart">↤</button><button class="round primary" id="playPause">▶</button><button class="round" id="toEnd">↦</button><span class="timecode" id="timecode">00:00 / 00:00</span></div>
+<div class="mediaList" id="mediaList"></div>
+<div class="muted">Preview shows the selected clip and text overlays. Timeline clips export in sequence.</div>
 </section>
-<nav class="tabs" aria-label="Main navigation">
- <button class="tab active" data-tab="studio">🎙 Studio</button>
- <button class="tab" data-tab="voices">♬ Voices</button>
- <button class="tab" data-tab="history">◷ History</button>
-</nav>
-<main id="studio" class="page">
- <section class="card">
-  <h3>01 / TEXT TO SPEECH <span class="badge">DEVICE ENGINE</span></h3>
-  <label for="script">YOUR SCRIPT</label>
-  <textarea id="script" maxlength="5000" placeholder="Type or paste your script here...">Welcome to CART3R Voice Studio. Your words, brought to life.</textarea>
-  <div class="rangehead"><span>Script length</span><span id="count">68 / 5000</span></div><div class="meter"><i id="meter"></i></div>
-  <div class="row">
-   <div><label for="language">VOICE LANGUAGE</label><select id="language"><option value="all">All languages</option></select></div>
-   <div><label for="voice">AVAILABLE VOICE</label><select id="voice"><option>Loading voices...</option></select></div>
-  </div>
-  <div class="rangehead"><span>Speaking speed</span><b id="rateVal">1.0×</b></div>
-  <input id="rate" type="range" min=".6" max="1.5" step=".1" value="1">
-  <div class="rangehead"><span>Pitch</span><b id="pitchVal">1.0</b></div>
-  <input id="pitch" type="range" min=".7" max="1.4" step=".1" value="1">
-  <div class="actions">
-   <button class="btn primary" id="speak">▶ GENERATE & PLAY</button>
-   <button class="btn" id="pause">Ⅱ PAUSE</button>
-   <button class="btn" id="stop">■ STOP</button>
-  </div>
-  <div class="status" id="status" role="status">Ready. Tap Generate & Play to start speaking.</div>
- </section>
- <section class="card">
-  <h3>02 / QUICK TOOLS</h3>
-  <div class="actions">
-   <button class="btn" id="copy">COPY TEXT</button>
-   <button class="btn" id="downloadText">SAVE SCRIPT</button>
-   <button class="btn" id="clear">CLEAR</button>
-  </div>
-  <div class="note">This first iPhone edition plays speech through your device's speech engine. Safari does not provide a reliable way to capture that speech as an MP3/WAV file, so the Save Script button saves your text, not generated audio.</div>
- </section>
-</main>
-<main id="voices" class="page hidden">
- <section class="card">
-  <h3>VOICE LIBRARY</h3>
-  <p class="status">These are voices exposed by iOS/Safari on this device. The available list depends on your iPhone language and downloaded system voices.</p>
-  <label for="voiceSearch">SEARCH VOICES</label><input type="text" id="voiceSearch" placeholder="Search name or language...">
-  <div id="voiceList"></div>
-  <div class="note">To add or download more iPhone voices, check Settings → Accessibility → Spoken Content → Voices. Menu names may vary by iOS version.</div>
- </section>
-</main>
-<main id="history" class="page hidden">
- <section class="card">
-  <h3>RECENT SCRIPTS</h3>
-  <p class="status">Your recent scripts are stored in this browser on this device.</p>
-  <div id="historyList"></div>
-  <button class="btn" id="clearHistory">CLEAR HISTORY</button>
- </section>
-</main>
-<div class="footer">CART3R VOICE STUDIO · V2.0 · No subscriptions · No payment features</div>
+<section>
+<div class="mainTabs">
+<button class="active" data-panel="timelinePanel">Edit</button><button data-panel="textPanel">Text</button><button data-panel="audioPanel">Audio</button><button data-panel="effectsPanel">Effects</button><button data-panel="canvasPanel">Canvas</button><button data-panel="exportPanel">Export</button>
 </div>
+<div class="panel toolPanel active" id="timelinePanel">
+<div class="panelTitle">MULTI-CLIP TIMELINE <span id="clipCount">0 clips</span></div>
+<div class="timelineShell"><div class="ruler"><span>00:00</span><span>00:05</span><span>00:10</span><span>00:15</span><span>00:20</span></div>
+<div class="trackRow"><div class="trackName">VIDEO</div><div class="trackLane" id="videoTrack"><span class="muted">Import video</span></div></div>
+<div class="trackRow"><div class="trackName">TEXT</div><div class="trackLane" id="textTrack"><span class="muted">Add text overlay</span></div></div>
+<div class="trackRow"><div class="trackName">AUDIO</div><div class="trackLane" id="audioTrack"><span class="muted">Add music</span></div></div>
+</div>
+<div class="timelineControls"><button id="split">✂ Split</button><button id="deleteClip">Delete</button><button id="duplicate">Duplicate</button><button id="moveLeft">← Move</button><button id="moveRight">Move →</button></div>
+<div class="clipList" id="clipList"><div class="muted">No clips yet. Tap Import.</div></div>
+<div class="field"><label>Selected clip trim · IN <span id="inLabel">0.0s</span></label><input id="trimIn" type="range" min="0" max="100" value="0"></div>
+<div class="field"><label>Selected clip trim · OUT <span id="outLabel">0.0s</span></label><input id="trimOut" type="range" min="0" max="100" value="100"></div>
+<div class="smallNote">Trim sliders set the selected clip's start and end. Split uses the current playback position. Drag-and-drop reordering is not supported in this mobile-first build; use Move buttons.</div>
+</div>
+<div class="panel toolPanel" id="textPanel">
+<div class="panelTitle">TEXT & TITLES <span>Multiple layers</span></div>
+<div class="field"><label>Text content</label><textarea id="textContent" placeholder="Write your title or subtitle"></textarea></div>
+<div class="two"><div class="field"><label>Font size</label><input id="textSize" type="number" min="10" max="100" value="32"></div><div class="field"><label>Text colour</label><input id="textColor" type="color" value="#ffffff"></div></div>
+<div class="two"><div class="field"><label>Position X (%)</label><input id="textX" type="range" min="5" max="95" value="50"></div><div class="field"><label>Position Y (%)</label><input id="textY" type="range" min="5" max="95" value="50"></div></div>
+<div class="two"><div class="field"><label>Background</label><select id="textBg"><option value="none">None</option><option value="rgba(0,0,0,.65)">Black label</option><option value="rgba(255,64,104,.85)">Pink label</option></select></div><div class="field"><label>Animation</label><select id="textAnim"><option value="none">None</option><option value="fade">Fade in/out</option><option value="pop">Pop</option></select></div></div>
+<div class="timelineControls"><button class="primary" id="addText">＋ Add text layer</button><button id="updateText">Update selected</button><button id="removeText">Remove selected</button></div>
+<div class="clipList" id="textList"><div class="muted">No text layers yet.</div></div>
+</div>
+<div class="panel toolPanel" id="audioPanel">
+<div class="panelTitle">AUDIO STUDIO <span>Music / voiceover</span></div>
+<div class="field"><label>Import audio or music</label><input id="audioInput" type="file" accept="audio/*" style="width:100%;color:white"></div>
+<div class="field"><label>Audio volume <span id="audioVolLabel">35%</span></label><input id="audioVol" type="range" min="0" max="1" step=".05" value=".35"></div>
+<div class="field"><label>Clip volume <span id="clipVolLabel">100%</span></label><input id="clipVol" type="range" min="0" max="1" step=".05" value="1"></div>
+<div class="timelineControls"><button id="removeAudio">Remove audio</button><button id="playAudio">▶ Preview music</button></div>
+<div class="clipList" id="audioList"><div class="muted">No background audio imported.</div></div>
+<div class="smallNote">This version supports one background music file mixed during export. Separate voiceover recording and multiple audio lanes are planned for a later engine upgrade.</div>
+</div>
+<div class="panel toolPanel" id="effectsPanel">
+<div class="panelTitle">FILTERS & ADJUSTMENTS</div>
+<div class="field"><label>Filter preset</label><select id="filter"><option value="none">Original</option><option value="contrast(1.15) saturate(1.25)">Vivid</option><option value="grayscale(1)">B&W</option><option value="sepia(.8)">Vintage</option><option value="brightness(1.12) contrast(1.08)">Bright</option><option value="saturate(.6)">Fade</option><option value="contrast(1.2) saturate(.8)">Cinematic</option></select></div>
+<div class="two"><div class="field"><label>Brightness</label><input id="brightness" type="range" min="50" max="150" value="100"></div><div class="field"><label>Contrast</label><input id="contrast" type="range" min="50" max="150" value="100"></div></div>
+<div class="field"><label>Saturation</label><input id="saturation" type="range" min="0" max="200" value="100"></div>
+<div class="field"><label>Speed <span id="speedLabel">1.0×</span></label><input id="speed" type="range" min=".5" max="2" step=".25" value="1"></div>
+<div class="field"><label>Transition between clips</label><select id="transition"><option value="cut">Hard cut</option><option value="fade">Fade to black (preview/export transition target)</option></select></div>
+<div class="smallNote">Keyframes, motion tracking, masks, chroma key and advanced transition packs are not implemented in this V2 build.</div>
+</div>
+<div class="panel toolPanel" id="canvasPanel">
+<div class="panelTitle">CANVAS & BACKGROUND</div>
+<div class="field"><label>Aspect ratio</label><select id="aspect"><option value="9:16">9:16 · Shorts / Reels</option><option value="16:9">16:9 · YouTube</option><option value="1:1">1:1 · Square</option><option value="4:5">4:5 · Portrait</option></select></div>
+<div class="field"><label>Fit mode</label><select id="fit"><option value="contain">Fit (show full video)</option><option value="cover">Fill (crop edges)</option></select></div>
+<div class="field"><label>Canvas background</label><input id="canvasColor" type="color" value="#000000"></div>
+<div class="field"><label>Project name</label><input id="projectName" type="text" value="My CART3R CUT project"></div>
+</div>
+<div class="panel toolPanel" id="exportPanel">
+<div class="panelTitle">EXPORT PROJECT <span>1080p target</span></div>
+<div class="field"><label>Resolution</label><select id="resolution"><option value="1080">1080p</option><option value="720">720p · safer on iPhone</option></select></div>
+<div class="field"><label>Frame rate</label><select id="fps"><option value="30">30 FPS</option><option value="24">24 FPS</option></select></div>
+<div class="field"><label>File format</label><select id="format"><option value="auto">Automatic (Safari-supported)</option></select></div>
+<div class="muted">The browser chooses a recording format supported by iOS Safari. MP4 is not guaranteed. Export may fail on long projects or if the phone runs low on memory.</div>
+<div class="progress"><div id="progressFill"></div></div><div class="status" id="exportStatus">Ready when you are.</div>
+<a id="downloadLink" class="hidden" style="display:block;color:#ff91a8;margin-top:10px" download>Save exported video</a>
+</div>
+</section>
+</div>
+</main>
+<div class="bottomBar"><button id="saveProject">Save project settings</button><button class="primary" id="exportBtn">⇩ Export video</button></div>
+<div class="modal" id="importModal"><div class="modalBox"><h3>Import media</h3><p class="muted">Choose video clips. You can select multiple files from your iPhone.</p><input id="videoInput" type="file" accept="video/*" multiple style="width:100%;color:white"><div class="modalActions"><button id="cancelImport">Cancel</button><button class="primary" id="confirmImport">Add selected media</button></div></div></div>
 <script>
 (()=>{
- const $=id=>document.getElementById(id);
- const synth=window.speechSynthesis;
- let voices=[];
- let history=readHistory();
- function readHistory(){try{return JSON.parse(localStorage.getItem('cart3r_history')||'[]')}catch(e){return []}}
- function saveHistory(){try{localStorage.setItem('cart3r_history',JSON.stringify(history.slice(0,30)))}catch(e){}}
- function setStatus(msg){$('status').textContent=msg}
- function refreshVoices(){
-  if(!synth){$('voice').innerHTML='<option>Speech synthesis unavailable</option>';setStatus('Speech synthesis is not available in this browser. Open this page in Safari.');return}
-  voices=synth.getVoices()||[];
-  const previous=$('voice').value;
-  const lang=$('language').value;
-  const filtered=voices.filter(v=>lang==='all'||v.lang.toLowerCase().startsWith(lang.toLowerCase()));
-  $('voice').innerHTML='';
-  if(!filtered.length){$('voice').add(new Option('Default device voice',''));return}
-  filtered.forEach(v=>{const label=`${v.name} (${v.lang})${v.default?' · Default':''}`;$('voice').add(new Option(label,v.voiceURI))});
-  if(previous&&[...$('voice').options].some(o=>o.value===previous))$('voice').value=previous;
-  renderVoiceList();
- }
- function renderVoiceList(){
-  const q=($('voiceSearch')?.value||'').toLowerCase();
-  const lang=$('language').value;
-  const list=voices.filter(v=>(lang==='all'||v.lang.toLowerCase().startsWith(lang))&&(`${v.name} ${v.lang}`.toLowerCase().includes(q)));
-  $('voiceList').innerHTML=list.length?list.map(v=>`<div class="historyitem"><strong>${escapeHtml(v.name)}</strong><small>${escapeHtml(v.lang)}${v.default?' · Default':''}</small><button class="btn" data-use="${escapeHtml(v.voiceURI)}">USE VOICE</button></div>`).join(''):'<p class="status">No matching voices found on this device.</p>';
-  $('voiceList').querySelectorAll('[data-use]').forEach(b=>b.addEventListener('click',()=>{$('voice').value=b.dataset.use;switchTab('studio');setStatus('Voice selected: '+(voices.find(v=>v.voiceURI===b.dataset.use)?.name||'Selected voice'))}));
- }
- function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
- function refreshLanguages(){
-  const langs=[...new Set(voices.map(v=>v.lang).filter(Boolean))].sort();
-  $('language').innerHTML='<option value="all">All languages</option>';
-  langs.forEach(l=>$('language').add(new Option(l,l)));
- }
- function updateCount(){
-  const n=$('script').value.length;$('count').textContent=`${n} / 5000`;$('meter').style.width=(n/5000*100)+'%';
- }
- function switchTab(name){
-  document.querySelectorAll('.page').forEach(p=>p.classList.toggle('hidden',p.id!==name));
-  document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('active',b.dataset.tab===name));
-  if(name==='history')renderHistory();
-  if(name==='voices')renderVoiceList();
- }
- function renderHistory(){
-  $('historyList').innerHTML=history.length?history.map((h,i)=>`<div class="historyitem"><strong>${escapeHtml(h.text.slice(0,65))}${h.text.length>65?'…':''}</strong><small>${escapeHtml(h.date)} · ${escapeHtml(h.voice)}</small><button class="btn" data-load="${i}">LOAD SCRIPT</button></div>`).join(''):'<p class="status">No saved scripts yet. Generate speech to add one.</p>';
-  $('historyList').querySelectorAll('[data-load]').forEach(b=>b.addEventListener('click',()=>{$('script').value=history[+b.dataset.load].text;updateCount();switchTab('studio');setStatus('Script loaded into the editor.')}));
- }
- $('script').addEventListener('input',updateCount);
- $('rate').addEventListener('input',()=> $('rateVal').textContent=Number($('rate').value).toFixed(1)+'×');
- $('pitch').addEventListener('input',()=> $('pitchVal').textContent=Number($('pitch').value).toFixed(1));
- $('language').addEventListener('change',refreshVoices);
- $('voiceSearch').addEventListener('input',renderVoiceList);
- document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>switchTab(b.dataset.tab)));
- $('speak').addEventListener('click',()=>{
-  const text=$('script').value.trim();
-  if(!text){setStatus('Write or paste some text first.');return}
-  if(!synth){setStatus('Speech synthesis is unavailable. Please use Safari.');return}
-  synth.cancel();
-  const utterance=new SpeechSynthesisUtterance(text);
-  const selected=voices.find(v=>v.voiceURI===$('voice').value);
-  if(selected)utterance.voice=selected;
-  utterance.rate=Number($('rate').value);
-  utterance.pitch=Number($('pitch').value);
-  utterance.onstart=()=>setStatus('Speaking now… Keep this page open while audio plays.');
-  utterance.onend=()=>setStatus('Playback finished.');
-  utterance.onerror=e=>setStatus('Speech error: '+(e.error||'Unable to speak this text.'));
-  synth.speak(utterance);
-  history.unshift({text,date:new Date().toLocaleString(),voice:selected?selected.name:'Default device voice'});
-  history=history.slice(0,30);saveHistory();
- });
- $('pause').addEventListener('click',()=>{if(!synth)return;if(synth.paused){synth.resume();setStatus('Playback resumed.')}else if(synth.speaking){synth.pause();setStatus('Playback paused.')}else setStatus('Nothing is playing right now.')});
- $('stop').addEventListener('click',()=>{if(synth)synth.cancel();setStatus('Playback stopped.')});
- $('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('script').value);setStatus('Script copied to clipboard.')}catch(e){$('script').select();setStatus('Select and copy the text manually.') }});
- $('downloadText').addEventListener('click',()=>{const blob=new Blob([$('script').value],{type:'text/plain;charset=utf-8'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='cart3r-voice-script.txt';a.click();URL.revokeObjectURL(url);setStatus('Text script saved.')});
- $('clear').addEventListener('click',()=>{$('script').value='';updateCount();setStatus('Editor cleared.')});
- $('clearHistory').addEventListener('click',()=>{if(confirm('Clear saved script history?')){history=[];saveHistory();renderHistory()}});
- if(synth){refreshVoices();if('onvoiceschanged'in synth)synth.onvoiceschanged=()=>{refreshLanguages();refreshVoices()};setTimeout(()=>{refreshLanguages();refreshVoices()},700)}
- updateCount();
+const $=id=>document.getElementById(id);
+const S={clips:[],texts:[],selected:0,selectedText:-1,audio:null,audioUrl:null,audioEl:null,playing:false,exporting:false};
+const player=$('player'), pc=$('previewCanvas'), pctx=pc.getContext('2d');
+let audioCtx=null,mediaSource=null,musicSource=null,musicGain=null,raf=0;
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+const active=()=>S.clips[S.selected];
+const fmt=n=>{n=Math.max(0,n||0);return String(Math.floor(n/60)).padStart(2,'0')+':'+String(Math.floor(n%60)).padStart(2,'0')};
+const clipDur=c=>Math.max(.05,c.out-c.in);
+function status(t){$('exportStatus').textContent=t}
+function setTab(id){document.querySelectorAll('.mainTabs button').forEach(b=>b.classList.toggle('active',b.dataset.panel===id));document.querySelectorAll('.toolPanel').forEach(p=>p.classList.toggle('active',p.id===id))}
+document.querySelectorAll('.mainTabs button').forEach(b=>b.onclick=()=>setTab(b.dataset.panel));
+function totalDuration(){return S.clips.reduce((a,c)=>a+clipDur(c),0)}
+function updateMeta(){$('projectMeta').textContent=($('projectName').value||'Untitled')+' · '+$('aspect').value;$('clipCount').textContent=S.clips.length+' clips'}
+function drawTimeline(){
+ const tracks=[['videoTrack',S.clips,'video'],['textTrack',S.texts,'text'],['audioTrack',S.audio? [S.audio]:[],'audio']];
+ tracks.forEach(([id,arr,type])=>{const el=$(id);el.innerHTML='';if(!arr.length){el.innerHTML='<span class="muted">'+(type==='video'?'Import video':type==='text'?'Add text overlay':'Add music')+'</span>';return}arr.forEach((item,i)=>{const b=document.createElement('button');b.className='trackBlock '+(type==='text'?'textBlock':type==='audio'?'audioBlock':'')+((type==='video'&&i===S.selected)||(type==='text'&&i===S.selectedText)?' selected':'');b.textContent=type==='video'?item.name:type==='text'?item.text.slice(0,18):item.name;b.onclick=()=>{if(type==='video')selectClip(i);if(type==='text')selectText(i)};el.append(b)})});
+ $('clipList').innerHTML='';if(!S.clips.length)$('clipList').innerHTML='<div class="muted">No clips yet. Tap Import.</div>';
+ S.clips.forEach((c,i)=>{const d=document.createElement('div');d.className='clipItem'+(i===S.selected?' sel':'');const info=document.createElement('div');const strong=document.createElement('strong');strong.textContent=(i+1)+'. '+c.name;const small=document.createElement('small');small.textContent=fmt(clipDur(c))+' · '+c.in.toFixed(1)+'–'+c.out.toFixed(1)+'s';info.append(strong,small);const btns=document.createElement('div');btns.className='miniBtns';[['↑',()=>moveClip(i,-1)],['↓',()=>moveClip(i,1)]].forEach(([t,fn])=>{const b=document.createElement('button');b.textContent=t;b.onclick=fn;btns.append(b)});d.append(info,btns);d.onclick=()=>selectClip(i);$('clipList').append(d)});
+ $('mediaList').innerHTML='';S.clips.forEach((c,i)=>{const d=document.createElement('div');d.className='mediaChip';const s=document.createElement('strong');s.textContent=c.name;const sm=document.createElement('small');sm.textContent=fmt(c.duration);d.append(s,sm);d.onclick=()=>selectClip(i);$('mediaList').append(d)});
+ $('textList').innerHTML='';if(!S.texts.length)$('textList').innerHTML='<div class="muted">No text layers yet.</div>';S.texts.forEach((t,i)=>{const d=document.createElement('div');d.className='clipItem'+(i===S.selectedText?' sel':'');d.innerHTML='<div><strong></strong><small></small></div><div class="miniBtns"><button>✎</button></div>';d.querySelector('strong').textContent=t.text||'Text layer';d.querySelector('small').textContent=t.size+'px · '+t.y+'% vertical';d.onclick=()=>selectText(i);$('textList').append(d)});
+ $('audioList').innerHTML=S.audio?'<div class="clipItem"><div><strong></strong><small>Background audio</small></div></div>':'<div class="muted">No background audio imported.</div>';if(S.audio)$('audioList').querySelector('strong').textContent=S.audio.name;
+ $('deleteClip').disabled=!S.clips.length;$('duplicate').disabled=!S.clips.length;$('split').disabled=!S.clips.length;$('moveLeft').disabled=S.selected<=0;$('moveRight').disabled=S.selected>=S.clips.length-1;
+ updateMeta();syncTrim();
+}
+function syncTrim(){const c=active();if(!c)return;$('trimIn').max=c.duration*10;$('trimOut').max=c.duration*10;$('trimIn').value=c.in*10;$('trimOut').value=c.out*10;$('inLabel').textContent=c.in.toFixed(1)+'s';$('outLabel').textContent=c.out.toFixed(1)+'s'}
+function selectClip(i){if(i<0||i>=S.clips.length)return;player.pause();S.playing=false;S.selected=i;const c=active();player.src=c.url;player.load();player.onloadedmetadata=()=>{player.currentTime=c.in;showPlayer();syncTrim();drawTimeline();updatePreview()};drawTimeline()}
+function showPlayer(){player.classList.remove('hidden');$('placeholder').classList.add('hidden')}
+function updatePreview(){const c=active();if(!c)return;const [aw,ah]=$('aspect').value.split(':').map(Number);$('stage').style.aspectRatio=aw+'/'+ah;player.style.objectFit=$('fit').value;player.style.filter=filterString();player.volume=Number($('clipVol').value);$('timecode').textContent=fmt(player.currentTime)+' / '+fmt(totalDuration());}
+function filterString(){return $('filter').value==='none'?'brightness('+Number($('brightness').value)/100+') contrast('+Number($('contrast').value)/100+') saturate('+Number($('saturation').value)/100+')':$('filter').value+' brightness('+Number($('brightness').value)/100+') contrast('+Number($('contrast').value)/100+') saturate('+Number($('saturation').value)/100+')'}
+async function importFiles(files){for(const f of files){if(!f.type.startsWith('video/'))continue;const url=URL.createObjectURL(f),v=document.createElement('video');v.preload='metadata';v.src=url;await new Promise(r=>{v.onloadedmetadata=r;v.onerror=r});if(!isFinite(v.duration)||v.duration<=0){URL.revokeObjectURL(url);continue}S.clips.push({file:f,url,name:f.name,duration:v.duration,in:0,out:v.duration})}if(S.clips.length)selectClip(S.clips.length-1);drawTimeline()}
+function moveClip(i,d){const j=i+d;if(j<0||j>=S.clips.length)return;[S.clips[i],S.clips[j]]=[S.clips[j],S.clips[i]];S.selected=j;selectClip(j)}
+$('importBtn').onclick=()=>$('importModal').classList.add('show');$('cancelImport').onclick=()=>$('importModal').classList.remove('show');$('confirmImport').onclick=()=>{importFiles([...$('videoInput').files]);$('videoInput').value='';$('importModal').classList.remove('show')};
+$('split').onclick=()=>{const c=active();if(!c)return;const t=player.currentTime;if(t<=c.in+.12||t>=c.out-.12){status('Move the playhead inside the clip before splitting.');return}const second={...c,name:c.name+' (split)',in:t};c.out=t;S.clips.splice(S.selected+1,0,second);S.selected++;selectClip(S.selected);status('Clip split.')};
+$('deleteClip').onclick=()=>{const c=active();if(!c)return;URL.revokeObjectURL(c.url);S.clips.splice(S.selected,1);S.selected=clamp(S.selected,0,Math.max(0,S.clips.length-1));if(S.clips.length)selectClip(S.selected);else{player.pause();player.removeAttribute('src');player.load();player.classList.add('hidden');$('placeholder').classList.remove('hidden')}drawTimeline()};
+$('duplicate').onclick=()=>{const c=active();if(!c)return;S.clips.splice(S.selected+1,0,{...c,name:c.name+' copy'});S.selected++;selectClip(S.selected)};
+$('moveLeft').onclick=()=>moveClip(S.selected,-1);$('moveRight').onclick=()=>moveClip(S.selected,1);
+$('trimIn').oninput=()=>{const c=active();if(!c)return;c.in=Math.min(Number($('trimIn').value)/10,c.out-.1);if(player.currentTime<c.in)player.currentTime=c.in;syncTrim();drawTimeline()};
+$('trimOut').oninput=()=>{const c=active();if(!c)return;c.out=Math.max(Number($('trimOut').value)/10,c.in+.1);c.out=Math.min(c.out,c.duration);if(player.currentTime>c.out)player.currentTime=c.out;syncTrim();drawTimeline()};
+$('playPause').onclick=async()=>{if(!S.clips.length)return;if(S.playing){player.pause();S.playing=false;$('playPause').textContent='▶'}else{const c=active();if(player.currentTime<c.in||player.currentTime>=c.out)player.currentTime=c.in;try{await player.play();S.playing=true;$('playPause').textContent='Ⅱ'}catch(e){status('Tap play again to start playback.')}}};
+$('toStart').onclick=()=>{if(active())player.currentTime=active().in};$('toEnd').onclick=()=>{if(active())player.currentTime=Math.max(active().in,active().out-.1)};
+player.ontimeupdate=()=>{const c=active();if(c&&player.currentTime>=c.out){player.pause();S.playing=false;$('playPause').textContent='▶';player.currentTime=c.in}updatePreview()};
+player.onended=()=>{S.playing=false;$('playPause').textContent='▶'};
+$('addText').onclick=()=>{const text=$('textContent').value.trim();if(!text){status('Enter text first.');return}S.texts.push({text,size:clamp(Number($('textSize').value)||32,10,100),color:$('textColor').value,x:Number($('textX').value),y:Number($('textY').value),bg:$('textBg').value,anim:$('textAnim').value});selectText(S.texts.length-1)};
+function selectText(i){S.selectedText=i;const t=S.texts[i];if(!t)return;$('textContent').value=t.text;$('textSize').value=t.size;$('textColor').value=t.color;$('textX').value=t.x;$('textY').value=t.y;$('textBg').value=t.bg;$('textAnim').value=t.anim;drawTimeline()}
+$('updateText').onclick=()=>{const t=S.texts[S.selectedText];if(!t){status('Select a text layer first.');return}Object.assign(t,{text:$('textContent').value,size:clamp(Number($('textSize').value)||32,10,100),color:$('textColor').value,x:Number($('textX').value),y:Number($('textY').value),bg:$('textBg').value,anim:$('textAnim').value});drawTimeline()};
+$('removeText').onclick=()=>{if(S.selectedText<0)return;S.texts.splice(S.selectedText,1);S.selectedText=-1;drawTimeline()};
+$('audioInput').onchange=e=>{const f=e.target.files[0];if(!f)return;if(S.audioUrl)URL.revokeObjectURL(S.audioUrl);S.audio=f;S.audioUrl=URL.createObjectURL(f);S.audioEl=new Audio(S.audioUrl);S.audioEl.loop=true;drawTimeline()};
+$('removeAudio').onclick=()=>{if(S.audioUrl)URL.revokeObjectURL(S.audioUrl);if(S.audioEl)S.audioEl.pause();S.audio=null;S.audioUrl=null;S.audioEl=null;drawTimeline()};
+$('playAudio').onclick=async()=>{if(!S.audioEl){status('Import an audio file first.');return}try{S.audioEl.volume=Number($('audioVol').value);await S.audioEl.play()}catch(e){status('Could not preview audio in this browser.')}};
+$('audioVol').oninput=()=>{$('audioVolLabel').textContent=Math.round($('audioVol').value*100)+'%';if(S.audioEl)S.audioEl.volume=Number($('audioVol').value)};
+$('clipVol').oninput=()=>{$('clipVolLabel').textContent=Math.round($('clipVol').value*100)+'%';player.volume=Number($('clipVol').value)};
+$('speed').oninput=()=>{$('speedLabel').textContent=Number($('speed').value).toFixed(2)+'×';player.playbackRate=Number($('speed').value)};
+['filter','brightness','contrast','saturation','fit','aspect','canvasColor'].forEach(id=>$(id).addEventListener('input',updatePreview));
+$('projectName').oninput=updateMeta;
+function drawExportFrame(v,w,h,elapsed){pctx.fillStyle=$('canvasColor').value;pctx.fillRect(0,0,w,h);if(v.videoWidth){const scale=$('fit').value==='cover'?Math.max(w/v.videoWidth,h/v.videoHeight):Math.min(w/v.videoWidth,h/v.videoHeight),dw=v.videoWidth*scale,dh=v.videoHeight*scale;pctx.save();pctx.filter=filterString();pctx.drawImage(v,(w-dw)/2,(h-dh)/2,dw,dh);pctx.restore()}S.texts.forEach(t=>{pctx.save();const sz=t.size*w/360;pctx.font='800 '+sz+'px -apple-system,Arial,sans-serif';pctx.textAlign='center';pctx.textBaseline='middle';const lines=t.text.split('\n'),lh=sz*1.18,x=w*t.x/100,y=h*t.y/100;if(t.bg!=='none'){const max=Math.max(...lines.map(l=>pctx.measureText(l).width));pctx.fillStyle=t.bg;pctx.fillRect(x-max/2-10,y-lh*lines.length/2-5,max+20,lh*lines.length+10)}pctx.lineWidth=Math.max(2,sz*.1);pctx.strokeStyle='#000';pctx.fillStyle=t.color;lines.forEach((line,i)=>{const yy=y+(i-(lines.length-1)/2)*lh;pctx.strokeText(line,x,yy,w*.9);pctx.fillText(line,x,yy,w*.9)});pctx.restore()})}
+function supportedMime(){if(!window.MediaRecorder)return '';for(const m of ['video/mp4;codecs=avc1.42E01E,mp4a.40.2','video/mp4','video/webm;codecs=vp9,opus','video/webm'])if(MediaRecorder.isTypeSupported(m))return m;return ''}
+async function exportProject(){
+ if(S.exporting||!S.clips.length)return;const mime=supportedMime();if(!mime){status('This Safari version does not support browser video recording. Try an updated iOS version or desktop browser.');return}
+ S.exporting=true;$('exportBtn').disabled=true;$('exportTop').disabled=true;$('progressFill').style.width='0%';$('downloadLink').classList.add('hidden');
+ const [ar,br]=$('aspect').value.split(':').map(Number),res=Number($('resolution').value),w=ar>=br?res:Math.round(res*ar/br),h=br>=ar?res:Math.round(res*br/ar),fps=Number($('fps').value),total=S.clips.reduce((sum,c)=>sum+clipDur(c)/Number($('speed').value),0);
+ let stream=null,rec=null,chunks=[],musicEl=null,ac=null,source=null,gain=null,rafId=0;
+ try{
+  const AC=window.AudioContext||window.webkitAudioContext;if(AC){ac=new AC();await ac.resume();const dest=ac.createMediaStreamDestination();source=ac.createMediaElementSource(player);const clipGain=ac.createGain();clipGain.gain.value=Number($('clipVol').value);source.connect(clipGain);clipGain.connect(dest);clipGain.connect(ac.destination);
+   if(S.audioUrl){musicEl=new Audio(S.audioUrl);musicEl.loop=true;musicEl.crossOrigin='anonymous';const ms=ac.createMediaElementSource(musicEl);gain=ac.createGain();gain.gain.value=Number($('audioVol').value);ms.connect(gain);gain.connect(dest);gain.connect(ac.destination);await musicEl.play()}
+   stream=pc.captureStream(fps);dest.stream.getAudioTracks().forEach(t=>stream.addTrack(t));
+  }else stream=pc.captureStream(fps);
+  pc.width=w;pc.height=h;rec=new MediaRecorder(stream,{mimeType:mime,videoBitsPerSecond:res===1080?6500000:3500000});rec.ondataavailable=e=>{if(e.data&&e.data.size)chunks.push(e.data)};const stopped=new Promise((resolve,reject)=>{rec.onstop=resolve;rec.onerror=e=>reject(e.error||Error('Recorder error'))});rec.start(1000);
+  const loop=()=>{if(player.readyState>=2)drawExportFrame(player,w,h,0);rafId=requestAnimationFrame(loop)};loop();
+  let elapsed=0;
+  for(let i=0;i<S.clips.length;i++){const c=S.clips[i];S.selected=i;drawTimeline();player.pause();player.src=c.url;await new Promise((resolve,reject)=>{player.onloadedmetadata=resolve;player.onerror=()=>reject(Error('Unable to load '+c.name));player.load()});player.currentTime=c.in;await new Promise(resolve=>{player.onseeked=resolve;setTimeout(resolve,600)});player.playbackRate=Number($('speed').value);player.volume=Number($('clipVol').value);await player.play();
+   while(player.currentTime<c.out-.035){const pct=100*(elapsed+(player.currentTime-c.in)/Number($('speed').value))/Math.max(total,.01);$('progressFill').style.width=Math.min(99,pct)+'%';status('Rendering '+(i+1)+'/'+S.clips.length+' · '+Math.round(pct)+'%');await new Promise(r=>setTimeout(r,70))}
+   player.pause();elapsed+=clipDur(c)/Number($('speed').value)
+  }
+  cancelAnimationFrame(rafId);player.pause();if(musicEl)musicEl.pause();rec.stop();await stopped;const blob=new Blob(chunks,{type:mime}),url=URL.createObjectURL(blob),ext=mime.includes('mp4')?'mp4':'webm';$('downloadLink').href=url;$('downloadLink').download='CART3R-CUT-'+Date.now()+'.'+ext;$('downloadLink').textContent='Save video · '+(blob.size/1048576).toFixed(1)+' MB · '+ext.toUpperCase();$('downloadLink').classList.remove('hidden');$('progressFill').style.width='100%';status('Export finished. Tap “Save video” to download. Check the format shown above.');
+ }catch(e){cancelAnimationFrame(rafId);status('Export failed: '+(e.message||e)+'. Try 720p, fewer clips or shorter footage.')}
+ finally{if(stream)stream.getTracks().forEach(t=>t.stop());if(musicEl)musicEl.pause();if(ac)ac.close().catch(()=>{});S.exporting=false;$('exportBtn').disabled=false;$('exportTop').disabled=false}
+}
+$('exportBtn').onclick=exportProject;$('exportTop').onclick=()=>{setTab('exportPanel');window.scrollTo({top:document.body.scrollHeight,behavior:'smooth'})};
+$('saveProject').onclick=()=>{const data={app:'CART3R CUT',version:2,name:$('projectName').value,aspect:$('aspect').value,fit:$('fit').value,filter:$('filter').value,speed:$('speed').value,texts:S.texts,clips:S.clips.map(c=>({name:c.name,duration:c.duration,in:c.in,out:c.out}))};const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));a.download='CART3R-CUT-project.json';a.click();status('Project settings saved. Media files are not included; keep original videos and audio.')};
+$('newProject').onclick=()=>{if(!confirm('Start a new project? Current edits will be cleared.'))return;S.clips.forEach(c=>URL.revokeObjectURL(c.url));S.clips=[];S.texts=[];if(S.audioUrl)URL.revokeObjectURL(S.audioUrl);S.audio=null;S.audioUrl=null;S.audioEl=null;player.pause();player.removeAttribute('src');player.load();player.classList.add('hidden');$('placeholder').classList.remove('hidden');drawTimeline()};
+$('projectName').value='FlickLore Short';$('aspect').value='9:16';updateMeta();drawTimeline();
 })();
 </script>
 </body>
